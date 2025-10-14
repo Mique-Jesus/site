@@ -1,33 +1,43 @@
-# Miguel Á. Jesús Correa — Portfolio (Data & AI for Public Value)
+# Miguel Jesús — Sitio Web Profesional
 
-Sitio web profesional y portafolio de **Miguel A. Jesús**, analista de datos y especialista en evaluación que aplica IA y métodos cuantitativos a integridad, justicia y desarrollo.  
-El sitio es **bilingüe (ES/EN)**, tiene **modo claro/oscuro**, **fondo interactivo** (canvas), **timeline** de experiencia y **descarga de CV**.
+Sitio personal de **Miguel A. Jesús** (data & AI for the public good).  
+Proyecto estático rápido y accesible (HTML/CSS/JS), con un diseño inspirado en el portafolio v4 de Brittany Chiang (MIT).
 
-🟢 Demo: https://mique-jesus.github.io/site/
-
----
-
-## Características
-- 🎛️ **Modo claro/oscuro** con persistencia (localStorage).
-- 🌐 **Selector de idioma EN/ES** (traducción instantánea vía `data-i18n`).
-- 🕸️ **Fondo interactivo** tipo red de partículas (Canvas).
-- 🕑 **Línea de tiempo** de experiencia.
-- ⌨️ **Efecto typing** en el hero (frases bilingües).
-- 📄 **Descarga de CV** en PDF.
-- 📱 **Responsive** (HTML/CSS puro, sin frameworks).
+**Demo:** `https://mique-jesus.github.io/site/`  
+**Tecnologías:** HTML · CSS · JavaScript (vanilla) · SVG · Google Fonts · Vanta.js (Globe)
 
 ---
 
-## Estructura del proyecto
-/ (raíz del repo)
-├─ index.html
-├─ styles.css
-├─ main.js
-└─ Miguel_Jesus_CV_2025.pdf
+## ✨ Características
+
+- **Hero** con palabra dinámica rotatoria (**DATA / AI / TECH**), párrafo justificado y alto de vista completo.
+- **Header sticky** con anclas: *About*, *Experience*, *Projects*, *Contact* + botón **Resume**.
+- **Logo** hexagonal con “M” (SVG) y **rails laterales**: redes a la izquierda y correo vertical a la derecha.
+- **About** en tono narrativo + foto + lista de **skills** en 3×3 bullets.  
+  Incluye enlace destacado a **IgnovaTech** (siempre en color de acento).
+- **Experience** con **tabs accesibles** y **banderas** (PE/US) en los empleadores.
+- **Projects**:
+  - **Medium Series**: **slider** de 3 imágenes con autoplay y dots.
+  - **Innovation Lab (Judicial Branch)**: video de YouTube embebido (modo privacidad mejorado).
+  - **Incorruptible Data (Alerting System)**: video de YouTube embebido (modo privacidad mejorado).
+- **Contact / Get in touch** orientado a oportunidades (roles, colaboraciones, pilotos).
+- **Fondo interactivo** con **Vanta.js Globe** en el hero (con degradación elegante en móvil).
+- **Responsive**: rejillas que pasan a 1 columna, tipografía fluida con `clamp()` y ajustes para móvil/notch.
 
 ---
 
-## Cómo desplegar en GitHub Pages
+## 📁 Estructura
+
+/
+├── index.html # Estructura de la SPA
+├── styles.css # Variables de tema, layout, componentes y responsive
+├── main.js # Rotador del hero, tabs, slider, Vanta Globe
+└── assets/ # Imágenes (me.jpg, medium-*.png), íconos, CV, favicon
+
+
+---
+
+## 🚀 Cómo desplegar en GitHub Pages
 1. Sube/actualiza `index.html`, `styles.css`, `main.js` y `Miguel_Jesus_CV_2025.pdf` en la **raíz** del repo.
 2. Ve a **Settings → Pages**.
 3. En **Build and deployment**: Source = **Deploy from a branch**.
@@ -38,41 +48,19 @@ El sitio es **bilingüe (ES/EN)**, tiene **modo claro/oscuro**, **fondo interact
 
 ---
 
-## Personalización
-- **Nombre, claim, enlaces**: editar en `index.html` (sección `<header>` y `#home`).
-- **Frases del typing**: arreglo `phrases` en `main.js` (en `en` y `es`).
-- **Textos EN/ES**: claves `i18n` en `main.js` y atributos `data-i18n` en `index.html`.
-- **Colores/estilos**: variables CSS en `styles.css` (`:root` y `:root.light`).
-- **CV**: reemplazar `Miguel_Jesus_CV_2025.pdf` manteniendo el mismo nombre o actualiza el `href`.
+## 📱 Responsive y accesibilidad
+- @media (max-width: 900px) para colapsar grids a 1 columna (About, Projects, Tabs).
+- Tipografía fluida con clamp() en títulos y subtítulos.
+- svh para altura del hero en móvil y env(safe-area-inset-*) para notch.
+- Alto táctil recomendado en botones/enlaces (~44×44 px).
+- Reduced motion: el slider respeta prefers-reduced-motion.
 
 ---
 
-## Añadir sección “Proyectos” (opcional)
-1. En `index.html`, debajo de “Selected Writings”, agrega un `<section id="projects">` con tarjetas.
-2. Estilos: reutiliza `.card` y `.tags` de `styles.css`.
-3. (Opcional) Agrega logos/imágenes y links a Medium, GitHub o demos.
-
-> Si lo deseas, puedo entregarte un bloque prearmado de tarjetas con hover/tecnologías.
-
----
-
-## Accesibilidad y rendimiento
-- Contrastes verificados en oscuro y claro.
-- Semántica básica (`<section>`, `<nav>`, `<h1>-<h3>`).
-- Sin dependencias externas pesadas; solo Google Fonts.
-
----
-
-## Tecnologías
-- **HTML5**, **CSS3**, **JavaScript** (Canvas).
-- Sin frameworks; fácil de mantener y versionar.
-
----
-
-## Troubleshooting
-- **No carga el estilo/JS**: confirma que `index.html` referencia `styles.css` y `main.js` en la raíz.
-- **Cambios no se ven**: haz *hard refresh* (Ctrl/Cmd + F5) o limpia caché.
-- **Página no publica**: revisa Settings → Pages (branch/carpeta correctos).
+## 🛠️ Notas de rendimiento
+- Vanta Globe: en móviles se reduce la densidad/interacción para ahorrar recursos.
+- Los iframes usan loading="lazy".
+- Imágenes del slider con loading="lazy" y object-fit: contain para evitar recortes.
 
 ---
 
@@ -83,4 +71,3 @@ MIT. Puedes usar y adaptar el código con atribución.
 
 ## Contacto
 - Email: miguel.jesus.cor@gmail.com  
-- Links: https://linktr.ee/mique.jesus
