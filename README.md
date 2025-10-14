@@ -1,6 +1,6 @@
 # Miguel Jesús — Sitio Web Profesional
 
-Sitio personal de **Miguel A. Jesús** (data & AI for the public good).  
+Sitio personal de **Miguel A. Jesús Correa** (data & AI for the public good).  
 Proyecto estático rápido y accesible (HTML/CSS/JS), con un diseño inspirado en el portafolio v4 de Brittany Chiang (MIT).
 
 **Demo:** `https://mique-jesus.github.io/site/`  
