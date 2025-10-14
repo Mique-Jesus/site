@@ -29,9 +29,13 @@ Proyecto estático rápido y accesible (HTML/CSS/JS), con un diseño inspirado e
 ## 📁 Estructura
 
 /
+
 ├── index.html # Estructura de la SPA
+
 ├── styles.css # Variables de tema, layout, componentes y responsive
+
 ├── main.js # Rotador del hero, tabs, slider, Vanta Globe
+
 └── assets/ # Imágenes (me.jpg, medium-*.png), íconos, CV, favicon
 
 
